@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write one funny bathroom-mirror note to /output/entry.txt.
 
-The note is a single line (72 characters), written with no trailing
+The note is a single line (73 characters), written with no trailing
 newline, so the gate sees exactly the line a person would stick on
 a bathroom mirror.
 """
